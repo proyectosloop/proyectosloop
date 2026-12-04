@@ -1,40 +1,48 @@
-<!-- ============================================================
-  PERFIL DE GITHUB — instrucciones rápidas
-  1. Crea un repositorio PÚBLICO con el MISMO nombre que tu usuario de GitHub.
-  2. Sube este archivo como README.md
-  3. Reemplaza TU_USUARIO por tu usuario real (búsqueda y reemplazo en todo el archivo)
-  4. Ajusta los textos marcados con ✏️
-============================================================ -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:140505,50:7a0f0f,100:c0201f&height=220&section=header&text=Proyectos&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Ingenier%C3%ADa%20Electr%C3%B3nica%20%C3%97%20Software%20%C3%97%20IoT&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2B2F33,100:CC1F2F&height=200&section=header&text=Ing%C3%A9niaDev&fontSize=60&fontColor=FFFFFF&fontAlignY=38&desc=Electr%C3%B3nica%20%C3%97%20Software%20%C3%97%20IoT&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="IngéniaDev"/>
 
-<a href="https://github.com/TU_USUARIO">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=ff3b3b&center=true&vCenter=true&width=640&lines=Estudiante+de+Ingenier%C3%ADa+Electr%C3%B3nica+%F0%9F%93%A1;Python+%7C+FastAPI+%7C+Streamlit+%7C+OpenCV;ESP32+%7C+Arduino+%7C+IoT+%F0%9F%94%8C;Construyo+cosas+que+conectan+hardware+y+software" alt="Typing SVG" />
-</a>
+<img src="assets/logo-circular.png" width="130" alt="Logo IngéniaDev"/>
 
 <br/>
 
-![Seguidores](https://img.shields.io/github/followers/TU_USUARIO?label=Seguidores&style=for-the-badge&logo=github&color=c0201f&labelColor=140505)
-![Visitas](https://komarev.com/ghpvc/?username=TU_USUARIO&label=Visitas&style=for-the-badge&color=ff3b3b&labelColor=140505)
-![Ubicación](https://img.shields.io/badge/Florencia%2C%20Caquet%C3%A1-Colombia-ff3b3b?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=140505)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1300&color=CC1F2F&center=true&vCenter=true&width=620&lines=Donde+la+se%C3%B1al+se+convierte+en+c%C3%B3digo;Proyectos+reales%2C+explicados+paso+a+paso;Tutoriales+de+Python%2C+ESP32+y+visi%C3%B3n+artificial" alt="Typing SVG"/>
+
+<br/>
+
+![Seguidores](https://img.shields.io/github/followers/proyectosloop?label=Seguidores&style=for-the-badge&logo=github&color=CC1F2F&labelColor=2B2F33)
+![Visitas](https://komarev.com/ghpvc/?username=proyectosloop&label=Visitas&style=for-the-badge&color=CC1F2F&labelColor=2B2F33)
 
 </div>
 
 ---
 
-## 👋 Sobre mí
+## ⚡ Sobre IngéniaDev
 
-Soy **Proyectos**, estudiante de **Ingeniería Electrónica en la UNAD** y desarrollador desde **Florencia, Caquetá (Colombia)**. Me muevo entre el mundo del **hardware** (ESP32, Arduino, sensores, IoT) y el **software** (APIs, dashboards, visión por computadora), y complemento todo con **diseño gráfico y edición de video**.
+**IngéniaDev** es un laboratorio abierto donde la **electrónica** y el **software** se encuentran. Aquí documento proyectos de principio a fin: desde el circuito hasta la interfaz que lo muestra, con código limpio y explicaciones claras.
 
-> 💡 Me gusta construir proyectos completos: desde el circuito hasta la interfaz que lo muestra.
+> 💡 La idea es simple: construir, documentar y compartir para que cualquiera pueda replicarlo.
 
-- 🔭 Trabajando en: **automatización de un tanque de agua con ESP32** y **FinanceOS** (FastAPI)
-- 🎓 Aprendiendo: **Inteligencia Artificial aplicada a la ingeniería** y **IoT en la nube**
-- 🤖 Participando en: **Tech Riders 2026** (Robótica, UNAD)
-- 🎬 Fuera del código: **diseño gráfico** y **edición de video**
-- 📫 Escríbeme por los enlaces de abajo ✏️
+---
+
+## 📡 Qué encontrarás aquí
+
+<table>
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <h3>🛠️ Proyectos profesionales</h3>
+      <p>Soluciones completas listas para usar: APIs, dashboards y sistemas IoT.</p>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <h3>🎓 Proyectos académicos</h3>
+      <p>Prácticas de electrónica, control e inteligencia artificial bien documentadas.</p>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <h3>📚 Tutoriales</h3>
+      <p>Guías paso a paso, desde lo básico hasta proyectos avanzados.</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -56,76 +64,74 @@ Soy **Proyectos**, estudiante de **Ingeniería Electrónica en la UNAD** y desar
 
 <br/>
 
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-![Thinger.io](https://img.shields.io/badge/Thinger.io-00A3E0?style=for-the-badge&logoColor=white)
-![Resend](https://img.shields.io/badge/Resend-000000?style=for-the-badge&logo=resend&logoColor=white)
-![PptxGenJS](https://img.shields.io/badge/pptxgenjs-D24726?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-2B2F33?style=for-the-badge&logo=streamlit&logoColor=CC1F2F)
+![ESP32](https://img.shields.io/badge/ESP32-2B2F33?style=for-the-badge&logo=espressif&logoColor=CC1F2F)
+![Thinger.io](https://img.shields.io/badge/Thinger.io-2B2F33?style=for-the-badge&logoColor=CC1F2F)
 
 </div>
 
 ---
 
-## 🚀 Proyectos destacados
+## 🚀 Proyectos
+
+<!-- ✏️ Cuando publiques cada repositorio, cambia "En preparación" por:
+     <a href="https://github.com/proyectosloop/NOMBRE_REPO">Ver repositorio →</a> -->
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🐬 Visión por computadora (Programa Delfín)</h3>
-      <p>Proyecto de investigación con <b>OpenCV + KNN</b> presentado en congreso, con material documental y dashboard de guion en Streamlit.</p>
+      <h3>💧 Monitoreo IoT con ESP32</h3>
+      <p>Sistema de medición y control remoto de nivel de agua con sensores, lógica de bombeo y panel en la nube.</p>
       <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+        <img src="https://img.shields.io/badge/ESP32-CC1F2F?style=flat-square&logo=espressif&logoColor=white"/>
+        <img src="https://img.shields.io/badge/IoT-2B2F33?style=flat-square"/>
       </p>
-      <!-- ✏️ Cuando tengas el repo público: <a href="https://github.com/TU_USUARIO/NOMBRE_REPO">Ver repositorio →</a> -->
+      <sub>🚧 En preparación</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>💧 Automatización de tanque de agua</h3>
-      <p>Monitoreo y control de un tanque doméstico con <b>ESP32</b>: lectura de nivel, lógica de bombeo y visualización remota.</p>
+      <h3>👁️ Visión por computadora</h3>
+      <p>Clasificación de imágenes con <b>OpenCV</b> y <b>KNN</b>, explicada desde cero.</p>
       <p>
-        <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white"/>
-        <img src="https://img.shields.io/badge/IoT-140505?style=flat-square"/>
+        <img src="https://img.shields.io/badge/OpenCV-CC1F2F?style=flat-square&logo=opencv&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Python-2B2F33?style=flat-square&logo=python&logoColor=white"/>
       </p>
-      <!-- ✏️ <a href="https://github.com/TU_USUARIO/NOMBRE_REPO">Ver repositorio →</a> -->
+      <sub>🚧 En preparación</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>💳 FinanceOS</h3>
-      <p>Aplicación de finanzas con backend en <b>FastAPI</b> y correos transaccionales con Resend.</p>
+      <h3>⚙️ APIs con FastAPI</h3>
+      <p>Backends rápidos y bien estructurados, con buenas prácticas listas para producción.</p>
       <p>
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Resend-000000?style=flat-square&logo=resend&logoColor=white"/>
+        <img src="https://img.shields.io/badge/FastAPI-CC1F2F?style=flat-square&logo=fastapi&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Python-2B2F33?style=flat-square&logo=python&logoColor=white"/>
       </p>
-      <!-- ✏️ <a href="https://github.com/TU_USUARIO/NOMBRE_REPO">Ver repositorio →</a> -->
+      <sub>🚧 En preparación</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>🧠 Second Brain (SIG)</h3>
-      <p>Hub personal web y móvil para centralizar la gestión de la vida: tareas, notas y finanzas en un solo sistema.</p>
+      <h3>📟 Arduino desde cero</h3>
+      <p>Serie de tutoriales: sensores, pantallas LCD I2C, actuadores y más.</p>
       <p>
-        <img src="https://img.shields.io/badge/Web%20%2B%20M%C3%B3vil-c0201f?style=flat-square"/>
-        <img src="https://img.shields.io/badge/Arquitectura-7a0f0f?style=flat-square"/>
+        <img src="https://img.shields.io/badge/Arduino-CC1F2F?style=flat-square&logo=arduino&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Tutorial-2B2F33?style=flat-square"/>
       </p>
-      <!-- ✏️ <a href="https://github.com/TU_USUARIO/NOMBRE_REPO">Ver repositorio →</a> -->
+      <sub>🚧 En preparación</sub>
     </td>
   </tr>
 </table>
 
 ---
 
-## 📊 Estadísticas de GitHub
+## 📊 Estadísticas
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&bg_color=140505&title_color=ff3b3b&icon_color=ff3b3b&text_color=c9d1d9" alt="Stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=tokyonight&hide_border=true&bg_color=140505&title_color=ff3b3b&text_color=c9d1d9" alt="Lenguajes"/>
+<img src="profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" alt="Resumen del perfil"/>
 
-<img src="https://streak-stats.demolab.com?user=TU_USUARIO&theme=tokyonight&hide_border=true&background=140505&ring=ff3b3b&fire=ff8a3d&currStreakLabel=ff3b3b" alt="Racha"/>
+<img src="profile-summary-card-output/github_dark/3-stats.svg" height="170" alt="Estadísticas"/>
+<img src="profile-summary-card-output/github_dark/1-repos-per-language.svg" height="170" alt="Lenguajes"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=TU_USUARIO&bg_color=140505&color=ff3b3b&line=c0201f&point=ffffff&area=true&hide_border=true" alt="Actividad" width="100%"/>
+<img src="https://streak-stats.demolab.com?user=proyectosloop&hide_border=true&background=2B2F33&ring=CC1F2F&fire=CC1F2F&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=CC1F2F&sideLabels=E2E4E7&dates=9AA1A8&stroke=9AA1A8&locale=es" alt="Racha"/>
 
 </div>
 
@@ -134,29 +140,28 @@ Soy **Proyectos**, estudiante de **Ingeniería Electrónica en la UNAD** y desar
 ## 🐍 Contribuciones
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake" width="100%"/>
+  <img src="https://raw.githubusercontent.com/proyectosloop/proyectosloop/output/snake-dark.svg" alt="Serpiente de contribuciones" width="100%"/>
 </div>
-
-<!-- ✏️ Para activar la serpiente: crea el workflow de Platane/snk en tu repo de perfil
-     (https://github.com/Platane/snk) y se generará la rama "output". -->
 
 ---
 
-## 🤝 Conecta conmigo
+## 🤝 Sígueme
 
 <div align="center">
 
-<!-- ✏️ Reemplaza cada enlace por el tuyo y borra los que no uses -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/TU_USUARIO)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/TU_USUARIO)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@TU_CANAL)
-[![Email](https://img.shields.io/badge/Correo-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:TU_CORREO@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/57TU_NUMERO)
+[![GitHub](https://img.shields.io/badge/GitHub-2B2F33?style=for-the-badge&logo=github&logoColor=white)](https://github.com/proyectosloop)
+
+<!-- ✏️ Descomenta cada línea cuando crees la cuenta de la marca:
+[![YouTube](https://img.shields.io/badge/YouTube-CC1F2F?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@TU_CANAL)
+[![Instagram](https://img.shields.io/badge/Instagram-CC1F2F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/TU_CUENTA)
+[![TikTok](https://img.shields.io/badge/TikTok-2B2F33?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@TU_CUENTA)
+[![Correo](https://img.shields.io/badge/Correo-2B2F33?style=for-the-badge&logo=gmail&logoColor=white)](mailto:TU_CORREO_DE_MARCA)
+-->
 
 <br/>
 
-*«Del circuito a la interfaz, un proyecto a la vez.»* ⚡
+*«Donde la señal se convierte en código.»* ⚡
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c0201f,50:7a0f0f,100:140505&height=120&section=footer" width="100%" alt="Footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:CC1F2F,100:2B2F33&height=110&section=footer" width="100%" alt="Pie"/>
 
 </div>
