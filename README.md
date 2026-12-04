@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2B2F33,100:CC1F2F&height=200&section=header&text=Ing%C3%A9niaDev&fontSize=60&fontColor=FFFFFF&fontAlignY=38&desc=Electr%C3%B3nica%20%C3%97%20Software%20%C3%97%20IoT&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="IngéniaDev"/>
 
-<img src="assets/logo-circular.png" width="130" alt="Logo IngéniaDev"/>
+<img src="logo-circular.png" width="130" alt="Logo IngéniaDev"/>
 
 <br/>
 
