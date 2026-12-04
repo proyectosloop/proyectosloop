@@ -126,10 +126,8 @@
 
 <div align="center">
 
-<img src="profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" alt="Resumen del perfil"/>
-
-<img src="profile-summary-card-output/github_dark/3-stats.svg" height="170" alt="Estadísticas"/>
-<img src="profile-summary-card-output/github_dark/1-repos-per-language.svg" height="170" alt="Lenguajes"/>
+<img src="https://raw.githubusercontent.com/proyectosloop/proyectosloop/stats/stats.svg" height="190" alt="Estadísticas"/>
+<img src="https://raw.githubusercontent.com/proyectosloop/proyectosloop/stats/lenguajes.svg" height="190" alt="Lenguajes"/>
 
 <img src="https://streak-stats.demolab.com?user=proyectosloop&hide_border=true&background=2B2F33&ring=CC1F2F&fire=CC1F2F&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=CC1F2F&sideLabels=E2E4E7&dates=9AA1A8&stroke=9AA1A8&locale=es" alt="Racha"/>
 
